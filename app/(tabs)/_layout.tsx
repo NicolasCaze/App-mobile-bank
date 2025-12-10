@@ -23,7 +23,7 @@ export default function TabLayout() {
       <Tabs.Screen 
         name="index"
         options={{
-          title: 'Home',
+          title: '',
           tabBarIcon: ({ color, focused }) => (
             <Ionicons name={focused ? 'home-sharp' : 'home-outline'} color={color} size={24} />
           ),
@@ -31,7 +31,7 @@ export default function TabLayout() {
       <Tabs.Screen 
         name="transfert"
         options={{
-          title: 'Transfert',
+          title: '',
           tabBarIcon: ({ color, focused }) => (
             <FontAwesome6 name="arrow-right-arrow-left" size={24} color={color} />
           ),
